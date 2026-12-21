@@ -15,7 +15,8 @@ IB students often manage demanding coursework, projects, core requirements, extr
 - **Knowledge Quest quizzes:** Select a subject and subtopic, answer multiple-choice questions, view immediate answer feedback, track progress, and receive a final score.
 - **Study assistant:** Ask supported academic questions and receive answers through a local question-and-answer collection with Jaro-Winkler fuzzy matching.
 - **Snake game:** Take a short study break with swipe controls, three difficulty levels, scoring, and a saved high score.
-- **Persistent local data:** Deadlines, timetable selections, and game high scores are stored locally using `UserDefaults`.
+- **Persistent local data:** Deadlines, timetable selections, selected subjects, and game high scores are stored locally using `UserDefaults`.
+- **Grade calculator:** Estimate subject grades from component scores.
 
 ## Built With
 
@@ -59,16 +60,11 @@ The project uses SwiftUI state management and reusable views to keep the interfa
 5. Press the Run button or use `Command + R`.
 6. Allow notifications when prompted if you want deadline reminders.
 
-## Demo Login
+## First Launch (Onboarding)
 
-The current login screen is intended for demonstration purposes and uses local, hard-coded credentials:
-
-```text
-Username: student
-Password: 1234
-```
-
-This is not production authentication and should be replaced with secure account management before publishing the app for real users.
+There is no account or password. On first launch the app asks you to pick
+your 6 IB subjects; that choice personalizes the resource library and is
+saved on the device. After onboarding you go straight to the home tabs.
 
 ## How the App Stores Data
 
@@ -108,7 +104,7 @@ The implementation demonstrates techniques including:
 
 ## Future Improvements
 
-- Replace the demonstration login with secure authentication.
+- Add optional accounts/cloud sync if the app is ever published for multiple devices.
 - Allow students to upload and organize their own study resources.
 - Add collaboration or messaging between students.
 - Expand the quiz bank and study-assistant knowledge base.
@@ -123,3 +119,4 @@ Created by [Jaineel Sanghvi](https://github.com/jaineelsanghvi).
 ## Academic Context
 
 This project was developed as an IB Computer Science internal assessment based on the needs and feedback of an IB student client.
+
